@@ -1,56 +1,56 @@
 # Telegram-Temperatursensor
 ## Hilfe - Übersicht        
 ### Sensor-Befehle 
-##### /start
+#### /start
 Anmeldung beim Sensor.  
 Ein noch nicht registrierter Nutzer muss mit der **nächsten(!)** Nachricht **ohne Aufforderung** das Admin-Passwort senden und wird damit in die Liste der berechtigten Benutzer aufgenommen.  
 Es ist empfohlen, dass sich nur der 1. Nutzer auf diese Weise anmeldet, damit das Admin-Passwort nicht an andere Nutzer weitergegeben werden muss.  
 Stattdessen sollte der 1. Nutzer (= Admin) die weiteren Nutzer-IDs hinzufügen. (s. die Admin-Befehle)
-Das Admin-Passwort wird mit der Hardware geliefert.
+Das Admin-Passwort s. Hardware.
 
-##### /temp
+#### /temp
 Aktuelle Temperatur, kann jederzeit unabhängig vom Intervall abgerufen werden.
 
-##### /status
+#### /status
 Übersicht der Sensor-Einstellungen.
 
-##### /alarm
+#### /alarm
 Anzeige und Änderung der Alarmtemperatur. 
 Fällt die gemessene Temperatur auf diesen Wert ab, erfolgt eine sofortige Alarmmeldung. 
 Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur auf + 2°C über die Alarmtemperatur steigt. 
 Werte zwischen 0 und 40 sind möglich, Standardwert ist 10 °C. 
 Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
 
-##### /interval
+#### /interval
 Anzeige und Änderung der Intervall-Nachricht. 
 Intervall für die regelmäßige Benachrichtigung. 
 Werte zwischen 0 und 24 h sind möglich Standardwert ist 6 h. 0 bedeutet aus. 
 Intervallmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt. 
 
-##### /neustart
+#### /neustart
 Neustart und WiFi-Neuverbindung des Sensors. Gespeicherte Einstellungen bleiben erhalten.
 
 ### Erweiterte Admin-Befehle (Vorsicht!)
-##### /listid
+#### /listid
 Listet die IDs aller registrierten Benutzer auf.
 
-##### /addid
+#### /addid
 Fügt einen Nutzer über seine ID hinzu. Syntax: /addid:xxxxxxxx  
 Jeder Nutzer kann sich über https://telegram.me/myidbot mit dem Befehl /getid seine ID anzeigen lassen.  
 Die Eingabe der ID wird nicht auf Plausibilität geprüft!  
 Sei sorgsam beim Hinzufügen neuer User-ID, sonst bekommen evtl. fremde Nutzer Zugriff auf deinen Sensor oder die Nachricht verschwindet im Daten-Nirvana!
 
-##### /killid
+#### /killid
 Löscht einen gespeicherten Nutzer aus der Liste der berechtigten Nutzer: Syntax: /killid:xxxxxxxx"
 
-##### /factory
+#### /factory
 Zurücksetzen auf Werkseinstellungen. 
-Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:Passwort 
+Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:AdminPasswort 
 Danach erfolgt eine Sicherheitsabfrage. Alle gespeicherten Nutzer (auch Admin) werden gelöscht, die Standardwerte für Intervall (6 h) und Alarmtemperatur (10 °C) werden wiederhergestellt. Die Einstellungen des WLAN werden gelöscht. 
 Neuverbindung ist beim nächsten Start notwendig: 
 Wenn der Sensor keine Verbindung zu einem bekannten WLAN herstellen kann, öffnet er ein eigenes WLAN mit 
 SSID: "Telegram Sensor" 
-Netzwerk-Schlüssel: [wird mit der Hardware geliefert]  
+Netzwerk-Schlüssel: s. Hardware.  
 Mit diesem provisorischen WLAN verbinden, der Browser öffnet sich mit dem Menü zur Verbindung mit dem neuen WLAN. 
 Sollte die Seite sich nicht öffnen: [Telegram-Sensor einrichten](http://192.168.4.1)
 
