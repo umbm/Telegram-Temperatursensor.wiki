@@ -5,7 +5,7 @@
 Anmeldung beim Sensor.  
 Ein noch nicht registrierter Nutzer muss mit der **nächsten(!)** Nachricht **ohne Aufforderung** das Admin-Passwort senden und wird damit in die Liste der berechtigten Benutzer aufgenommen.  
 Es ist empfohlen, dass sich nur der 1. Nutzer auf diese Weise anmeldet, damit das Admin-Passwort nicht an andere Nutzer weitergegeben werden muss.  
-Stattdessen sollte der 1. Nutzer (= Admin) die weiteren Nutzer-IDs hinzufügen. (s. die Admin-Befehle)
+Stattdessen sollte der 1. Nutzer (= Admin) die weiteren Nutzer-IDs hinzufügen. (s. die Admin-Befehle)  
 Das Admin-Passwort s. Hardware.
 
 #### /temp
