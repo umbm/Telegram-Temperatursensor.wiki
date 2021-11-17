@@ -3,10 +3,10 @@
 ### Sensor-Befehle 
 #### /start
 Anmeldung beim Sensor.  
-Ein noch nicht registrierter Nutzer muss mit der **nächsten(!)** Nachricht **ohne Aufforderung** das Admin-Passwort senden und wird damit in die Liste der berechtigten Benutzer aufgenommen.  
-Es ist empfohlen, dass sich nur der 1. Nutzer auf diese Weise anmeldet, damit das Admin-Passwort nicht an andere Nutzer weitergegeben werden muss.  
+Ein noch nicht registrierter Nutzer muss mit der nächsten Nachricht das Werks-Passwort senden und wird damit in die Liste der berechtigten Benutzer aufgenommen. Für den 1. Nutzer (= Admin) wird anschließend die Änderung des Werks-Passworts angestoßen. Dieser Vorgang kann nicht übersprungen werden.  
+Es ist empfohlen, dass sich nur der 1. Nutzer auf diese Weise anmeldet, damit das Passwort nicht an andere Nutzer weitergegeben werden muss.  
 Stattdessen sollte der 1. Nutzer (= Admin) die weiteren Nutzer-IDs hinzufügen. (s. die Admin-Befehle)  
-Das Admin-Passwort s. Hardware.
+Für das Werks-Passwort s. Hardware.
 
 #### /temp
 Aktuelle Temperatur, kann jederzeit unabhängig vom Intervall abgerufen werden.
@@ -30,27 +30,30 @@ Intervallmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
 #### /neustart
 Neustart und WiFi-Neuverbindung des Sensors. Gespeicherte Einstellungen bleiben erhalten.
 
-### Erweiterte Admin-Befehle (Vorsicht!)
+### Erweiterte Admin-Befehle
 #### /listid
-Listet die IDs aller registrierten Benutzer auf.
+Listet die IDs aller registrierten Nutzer auf.
 
-#### /addid
+#### /addid:xxxxxxx
 Fügt einen Nutzer über seine ID hinzu. Syntax: /addid:xxxxxxxx  
 Jeder Nutzer kann sich über https://telegram.me/myidbot mit dem Befehl /getid seine ID anzeigen lassen.  
 Die Eingabe der ID wird nicht auf Plausibilität geprüft!  
-Sei sorgsam beim Hinzufügen neuer User-ID, sonst bekommen evtl. fremde Nutzer Zugriff auf deinen Sensor oder die Nachricht verschwindet im Daten-Nirvana!
+Sei sorgsam beim Hinzufügen neuer User-IDs, sonst bekommen evtl. fremde Nutzer Zugriff auf deinen Sensor oder die Nachrichten verschwinden im Daten-Nirvana!
 
-#### /killid
+#### /killid:xxxxxxxx
 Löscht einen gespeicherten Nutzer aus der Liste der berechtigten Nutzer: Syntax: /killid:xxxxxxxx"
+Die eigene ID kann nicht gelöscht werden. Dazu bitte als Admin /killid: nutzen.
+Die Admin-ID kann nur über zurücksetzen auf die Werkseinstellungen entfernt werden.
 
-#### /factory
+#### /factory:Passwort
 Zurücksetzen auf Werkseinstellungen. 
-Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:AdminPasswort 
-Danach erfolgt eine Sicherheitsabfrage. Alle gespeicherten Nutzer (auch Admin) werden gelöscht, die Standardwerte für Intervall (6 h) und Alarmtemperatur (10 °C) werden wiederhergestellt. Die Einstellungen des WLAN werden gelöscht. 
-Neuverbindung ist beim nächsten Start notwendig: 
+Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:Passwort 
+Danach erfolgt eine Sicherheitsabfrage.  
+Alle gespeicherten Nutzer (auch Admin) werden gelöscht, die Standardwerte für Intervall (6 h) und Alarmtemperatur (10 °C) werden wiederhergestellt. Die Einstellungen des WLAN werden gelöscht. 
+Eine Neuverbindung ist beim nächsten Start notwendig: 
 Wenn der Sensor keine Verbindung zu einem bekannten WLAN herstellen kann, öffnet er ein eigenes WLAN mit 
 SSID: "Telegram Sensor" 
 Netzwerk-Schlüssel: s. Hardware.  
 Mit diesem provisorischen WLAN verbinden, der Browser öffnet sich mit dem Menü zur Verbindung mit dem neuen WLAN. 
-Sollte die Seite sich nicht öffnen: [Telegram-Sensor einrichten](http://192.168.4.1)
+Sollte die Seite sich nicht öffnen: http://192.168.4.1
 
