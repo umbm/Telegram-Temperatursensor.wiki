@@ -48,7 +48,7 @@ Die Admin-ID kann nur über zurücksetzen auf die Werkseinstellungen entfernt we
 #### /resetpw:aktuellesPasswort
 Anstoßen der Änderung des momentanen Admin-Passworts.
 
-#### /setpw:Passwort
+#### /setpw:neuesPasswort
 Festlegen des neuen Passworts.  
 Dieser Befehl ist nur nach der 1. Registrierung des Admin oder nach /resetpw zugänglich
 
