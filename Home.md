@@ -45,6 +45,13 @@ Löscht einen gespeicherten Nutzer aus der Liste der berechtigten Nutzer: Syntax
 Die eigene ID kann nicht gelöscht werden. Dazu bitte als Admin /killid: nutzen.
 Die Admin-ID kann nur über zurücksetzen auf die Werkseinstellungen entfernt werden.
 
+#### /resetpw:aktuellesPasswort
+Anstoßen der Änderung des momentanen Admin-Passworts.
+
+#### /setpw:Passwort
+Festlegen des neuen Passworts.  
+Dieser Befehl ist nur nach der 1. Registrierung des Admin oder nach /resetpw zugänglich
+
 #### /factory:Passwort
 Zurücksetzen auf Werkseinstellungen. 
 Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:Passwort 
