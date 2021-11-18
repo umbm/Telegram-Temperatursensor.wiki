@@ -64,3 +64,7 @@ Netzwerk-Schlüssel: s. Hardware.
 Mit diesem provisorischen WLAN verbinden, der Browser öffnet sich mit dem Menü zur Verbindung mit dem neuen WLAN. 
 Sollte die Seite sich nicht öffnen: http://192.168.4.1
 
+### Notfall-Reset
+Ein Notfall-Reset auf Werkseinstellungen kann notwendig werden, wenn z.B. der Telegram-Account des Admin nicht mehr zur Verfügung steht (z.B. unvorhergesehener Wechsel der zugeordneten Telefonnummer).
+Dazu als unbekannter Nutzer den Chat mit /start beginnen und anstatt Werks-Passwort das Notfall-Passwort (s. Hardware) eingeben.
+Dadurch wird dann auch der ehemalige Admin-Account entfernt, ohne dass man Zugriff als Admin haben muss.
