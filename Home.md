@@ -1,4 +1,8 @@
 # Telegram-Temperatursensor
+
+Der Name des Sensors ist werkseitig festgelegt (s. Hardware), kann aber nach Übertragung des Bot an den Nutzer angepasst/verändert werden.   
+Zur Verbindung suche nach dem Namen des Bots in Telegram.  
+
 ## Hilfe - Übersicht        
 ### Sensor-Befehle 
 #### /start
@@ -67,6 +71,6 @@ Mit diesem provisorischen WLAN verbinden, der Browser öffnet sich mit dem Menü
 Sollte die Seite sich nicht öffnen: http://192.168.4.1
 
 ### Notfall-Reset
-Ein Notfall-Reset auf Werkseinstellungen kann notwendig werden, wenn z.B. der Telegram-Account des Admin nicht mehr zur Verfügung steht (z.B. unvorhergesehener Wechsel der zugeordneten Telefonnummer).
-Dazu als unbekannter Nutzer den Chat mit /start beginnen und anstatt Werks-Passwort das Notfall-Passwort (s. Hardware) eingeben.
+Ein Notfall-Reset auf Werkseinstellungen kann notwendig werden, wenn z.B. der Telegram-Account des Admin nicht mehr zur Verfügung steht (z.B. unvorhergesehener Wechsel der zugeordneten Telefonnummer).  
+Dazu als unbekannter Nutzer den Chat mit /start beginnen und anstatt Werks-Passwort das Notfall-Passwort (s. Hardware) eingeben.   
 Dadurch wird dann auch der ehemalige Admin-Account entfernt, ohne dass man Zugriff als Admin haben muss.
