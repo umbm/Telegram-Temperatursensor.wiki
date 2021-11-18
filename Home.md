@@ -54,7 +54,7 @@ Dieser Befehl ist nur nach der 1. Registrierung des Admin oder nach /resetpw zug
 
 #### /factory:Passwort
 Zurücksetzen auf Werkseinstellungen. 
-Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:Passwort 
+Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:Passwort  
 Danach erfolgt eine Sicherheitsabfrage.  
 Alle gespeicherten Nutzer (auch Admin) werden gelöscht, die Standardwerte für Intervall (6 h) und Alarmtemperatur (10 °C) werden wiederhergestellt. Die Einstellungen des WLAN werden gelöscht. 
 Eine Neuverbindung ist beim nächsten Start notwendig: 
