@@ -15,10 +15,11 @@ Aktuelle Temperatur, kann jederzeit unabhängig vom Intervall abgerufen werden.
 Übersicht der Sensor-Einstellungen.
 
 #### /alarm
-Anzeige und Änderung der Alarmtemperatur. 
-Fällt die gemessene Temperatur auf diesen Wert ab, erfolgt eine sofortige Alarmmeldung. 
-Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur auf + 2°C über die Alarmtemperatur steigt. 
-Werte zwischen 0 und 40 sind möglich, Standardwert ist 10 °C. 
+Anzeige und Änderung der Alarmtemperatur.   
+Fällt die gemessene Temperatur auf diesen Wert ab, erfolgt eine Alarmmeldung.  
+Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur auf + 2°C über die Alarmtemperatur steigt.  
+(Verhindert häufige Alarmmeldungen bei kleinen Schwankungen.)    
+Werte zwischen 0 und 40 sind möglich, Standardwert ist 10 °C.  
 Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
 
 #### /interval
