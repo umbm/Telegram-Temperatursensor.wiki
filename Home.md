@@ -57,6 +57,10 @@ Anstoßen der Änderung des momentanen Admin-Passworts.
 Festlegen des neuen Passworts.  
 Dieser Befehl ist nur nach der 1. Registrierung des Admin oder nach /resetpw zugänglich
 
+#### /bottoken  
+Zeigt den aktuell genutzten Bot-Token an.  
+Bitte speichere dir diesen Schlüssel, veröffentliche diesen aber nicht für andere Personen.
+
 #### /factory:Passwort
 Zurücksetzen auf Werkseinstellungen. 
 Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:Passwort  
