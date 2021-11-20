@@ -1,5 +1,15 @@
 # Telegram-Temperatursensor
 
+## Erste Schritte
+### WLAN einrichten
+Verbinde dich (Smartphone/PC) mit dem WLAN des Moduls "Telegram Sensor". (Passwort s. Hardware)  
+Es öffnet sich die Startseite des Sensor-Moduls http://192.168.4.1  
+
+
+
+
+
+
 Der Name des Sensors ist werkseitig festgelegt (s. Hardware), kann aber nach Übertragung des Bot an den Nutzer angepasst/verändert werden.   
 Zur Verbindung suche nach dem Namen des Bots in Telegram.  
 
