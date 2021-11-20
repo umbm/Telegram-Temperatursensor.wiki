@@ -1,20 +1,31 @@
 # Telegram-Temperatursensor
 
+***
+
 ## Erste Schritte
 ### WLAN einrichten
 Verbinde dich (Smartphone/PC) mit dem WLAN des Moduls "Telegram Sensor". (Passwort s. Hardware)  
 Es öffnet sich die Startseite des Sensor-Moduls http://192.168.4.1  
+Über Configure WiFi die Daten deines WLAN eingeben.  
+
+![](https://github.com/umbm/Telegram-Temperatursensor/blob/main/img/wifis.png)
 
 
+Das 3. Feld bei der Ersteinrichtung unverändert lassen, damit der vorkonfigurierte Bot erhalten bleibt!
 
+### Bot verbinden
+Nun in die Telegram-App wechseln und nach dem Namen des Bot (s. Hardware) suchen.   
+Der Name des Sensors ist vorprogrammiert, kann aber später angepasst werden.   
+  
+Mit /start wird der Chat gestartet, folge dann den weiteren Schritten zur Festlegung des 1. Nutzers.   
+(Werks-PW s. Hardware)
+  
+![]( https://github.com/umbm/Telegram-Temperatursensor/blob/main/img/starts.png)   
 
+***
 
-
-Der Name des Sensors ist werkseitig festgelegt (s. Hardware), kann aber nach Übertragung des Bot an den Nutzer angepasst/verändert werden.   
-Zur Verbindung suche nach dem Namen des Bots in Telegram.  
-
-## Hilfe - Übersicht        
-### Sensor-Befehle 
+     
+## Sensor-Befehle 
 #### /start
 Anmeldung beim Sensor.  
 Ein noch nicht registrierter Nutzer muss mit der nächsten Nachricht das Werks-Passwort senden und wird damit in die Liste der berechtigten Benutzer aufgenommen. Für den 1. Nutzer (= Admin) wird anschließend die Änderung des Werks-Passworts angestoßen. Dieser Vorgang kann nicht übersprungen werden.  
