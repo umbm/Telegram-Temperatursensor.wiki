@@ -87,7 +87,7 @@ Zurücksetzen auf Werkseinstellungen.
 Befehl wird nur mit dem Admin-Passwort ausgeführt: /factory:Passwort  
 Danach erfolgt eine Sicherheitsabfrage.  
 Alle gespeicherten Nutzer (auch Admin) werden gelöscht, die Standardwerte für Intervall (6 h) und Alarmtemperatur (10 °C) werden wiederhergestellt. Die Einstellungen des WLAN werden gelöscht. 
-Werksreset sollte nur ausgeführt werden, wenn man sich in unmittelbarer Nähe des Sensors befindet, sonst bekommt man keine Verbindung für die anschließende Neueinrichtung:  
+Werksreset sollte nur ausgeführt werden, wenn man sich in unmittelbarer Nähe des Sensors befindet, sonst bekommt man keine Verbindung für die anschließende [Neueinrichtung](https://github.com/umbm/Telegram-Temperatursensor/wiki#wlan-einrichten):  
 
 Wenn der Sensor keine Verbindung zu einem bekannten WLAN herstellen kann, öffnet er ein eigenes WLAN mit 
 SSID: "Telegram Sensor" 
