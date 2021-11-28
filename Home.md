@@ -56,7 +56,9 @@ Intervallmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
 #### /neustart
 Neustart und WiFi-Neuverbindung des Sensors. Gespeicherte Einstellungen bleiben erhalten.
 
-### Erweiterte Admin-Befehle
+***
+
+## Erweiterte Admin-Befehle
 #### /listid
 Listet die IDs aller registrierten Nutzer auf.
 
