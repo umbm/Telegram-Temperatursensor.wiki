@@ -55,10 +55,12 @@ Bei Stunden sind Werte zwischen 0 und 24 h möglich, bei Minuten 0 und 1440. Die
 Beispiele:    
 h6 entspricht 6 Stunden.    
 m90 entspricht 90 Minuten.   
- ist 6 h. 0 bedeutet aus.   
+h0 oder m0 bedeutet aus.   
 Voreinstellung ist 6 Stunden.  
 
-Intervallmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt. 
+Intervallmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
+Die Einstellung des Intervalls hat keinen Einfluss auf die Überwachung der Alarmtemperatur.         
+
 
 #### /neustart
 Neustart und WiFi-Neuverbindung des Sensors. Gespeicherte Einstellungen bleiben erhalten.
