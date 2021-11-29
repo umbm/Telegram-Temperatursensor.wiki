@@ -48,9 +48,16 @@ Werte zwischen 0 und 40 sind möglich, Standardwert ist 10 °C.
 Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
 
 #### /interval
-Anzeige und Änderung der Intervall-Nachricht. 
-Intervall für die regelmäßige Benachrichtigung. 
-Werte zwischen 0 und 24 h sind möglich Standardwert ist 6 h. 0 bedeutet aus. 
+Änderung des Intervalls für die regelmäßige Benachrichtigung.   
+
+Es ist die Eingabe als Stunden oder Minuten möglich. 
+Bei Stunden sind Werte zwischen 0 und 24 h möglich, bei Minuten 0 und 1440. Die Eingabe erfolgt mit vorangestellter Kennung h oder m.   
+Beispiele:    
+h6 entspricht 6 Stunden.    
+m90 entspricht 90 Minuten.   
+ ist 6 h. 0 bedeutet aus.   
+Voreinstellung ist 6 Stunden.  
+
 Intervallmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt. 
 
 #### /neustart
