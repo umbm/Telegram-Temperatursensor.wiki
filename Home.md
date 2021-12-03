@@ -25,7 +25,7 @@ Mit /start wird der Chat gestartet, folge dann den weiteren Schritten zur Festle
 ***
 
      
-## Sensor-Befehle 
+## Benutzer-Befehle 
 #### /start
 Anmeldung beim Sensor.  
 Ein noch nicht registrierter Nutzer muss mit der nächsten Nachricht das Werks-Passwort senden und wird damit in die Liste der berechtigten Benutzer aufgenommen. Für den 1. Nutzer (= Admin) wird anschließend die Änderung des Werks-Passworts angestoßen. Dieser Vorgang kann nicht übersprungen werden.  
@@ -47,6 +47,7 @@ Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur auf + 2°C über di
 Werte zwischen 0 und 40 sind möglich, Standardwert ist 10 °C.  
 Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
 
+
 #### /interval
 Änderung des Intervalls für die regelmäßige Benachrichtigung.   
 
@@ -65,6 +66,11 @@ Die Einstellung des Intervalls hat keinen Einfluss auf die Überwachung der Alar
 #### /neustart
 Neustart und WiFi-Neuverbindung des Sensors. Gespeicherte Einstellungen bleiben erhalten.
 
+
+#### /killid
+Eigene ID vom Bot abmelden.
+
+
 ***
 
 ## Erweiterte Admin-Befehle
@@ -78,8 +84,8 @@ Die Eingabe der ID wird nicht auf Plausibilität geprüft!
 Sei sorgsam beim Hinzufügen neuer User-IDs, sonst bekommen evtl. fremde Nutzer Zugriff auf deinen Sensor oder die Nachrichten verschwinden im Daten-Nirvana!
 
 #### /killid:xxxxxxxx
-Löscht einen gespeicherten Nutzer aus der Liste der berechtigten Nutzer: Syntax: /killid:xxxxxxxx"
-Die eigene ID kann nicht gelöscht werden. Dazu bitte als Admin /killid: nutzen.
+Löscht einen gespeicherten Nutzer aus der Liste der angemeldeten Nutzer:    
+Syntax: /killid:xxxxxxxx"   
 Die Admin-ID kann nur über zurücksetzen auf die Werkseinstellungen entfernt werden.
 
 #### /resetpw:aktuellesPasswort
@@ -88,6 +94,9 @@ Anstoßen der Änderung des momentanen Admin-Passworts.
 #### /setpw:neuesPasswort
 Festlegen des neuen Passworts.  
 Dieser Befehl ist nur nach der 1. Registrierung des Admin oder nach /resetpw zugänglich
+
+#### /resetalarm
+Setzt einen aktiven Alarm zurück, auch wenn die normale Temperatur dafür (Alarmtemp + 2) noch nicht erreicht ist.
 
 #### /bottoken  
 Zeigt den aktuell genutzten Bot-Token an.  
