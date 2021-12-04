@@ -47,7 +47,7 @@ Die Eingabe erfolgt mit vorangestellter Kennung **s** für **s**teigend, oder **
 Beispiele:   
 **s30** bedeutet, Alarm wenn die Temperatur auf 30°C oder höher steigt.     
 **f10** bedeutet, Alarm wenn die Temperatur auf 10°C oder weniger fällt.   
-Zur Überwachung einer Gefriertruhe, die nicht wärmer als -18°C werden soll, ist die richtige Einstellung **s-17**.
+Zur Überwachung einer Gefriertruhe, die nicht wärmer als -18°C werden soll, ist die richtige Einstellung **s-17**.   
 Zur Überwachung eines Winter-Gewächshauses, das nicht kälter als 10°C werden sollte, ist die richtige Einstellung **f9**.    
    
 Werte zwischen -25 und 80 sind möglich, Standardwert ist f10 (fallend bei 10°C).  
