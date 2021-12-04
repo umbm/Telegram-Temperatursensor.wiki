@@ -43,7 +43,7 @@ Aktuelle Temperatur, kann jederzeit unabhängig vom Intervall abgerufen werden.
 Anzeige und Änderung der Alarmtemperatur.      
 Fällt oder steigt die gemessene Temperatur auf diesen Wert, erfolgt eine Alarmmeldung.  
 Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur wieder um 2°C von der Alarmtemperatur abweicht. Dies verhindert häufige Alarmmeldungen bei kleinen Schwankungen.   
-Die Eingabe erfolgt mit vorangestellter Kennung **s** für steigend, oder **f** für fallend.    
+Die Eingabe erfolgt mit vorangestellter Kennung **s** für **s**teigend, oder **f** für **f**allend.    
 Beispiele:   
 **s30** bedeutet, Alarm wenn die Temperatur auf 30°C oder höher steigt.     
 **f10** bedeutet, Alarm wenn die Temperatur auf 10°C oder weniger fällt.   
@@ -59,12 +59,13 @@ Der Admin hat die Möglichkeit, den Alarm mit [/resetalarm](https://github.com/u
 Änderung des Intervalls für die regelmäßige Benachrichtigung.   
 
 Es ist die Eingabe als Stunden oder Minuten möglich. 
-Bei Stunden sind Werte zwischen 0 und 24 h möglich, bei Minuten 0 und 1440. Die Eingabe erfolgt mit vorangestellter Kennung h für Stunden oder m für Minuten.   
+Bei Stunden sind Werte zwischen 0 und 24 h möglich, bei Minuten 0 und 1440.    
+Die Eingabe erfolgt mit vorangestellter Kennung **h** für **Stunden** oder **m** für **Minuten**.   
 Beispiele:    
-h6 entspricht 6 Stunden.    
-m90 entspricht 90 Minuten.   
-h0 oder m0 bedeutet aus.   
-Voreinstellung ist 6 Stunden.  
+**h6** entspricht 6 Stunden.    
+**m90** entspricht 90 Minuten.   
+**h0** oder **m0** bedeutet aus.   
+Voreinstellung ist 6 Stunden (h6).  
 
 Intervallmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
 Die Einstellung des Intervalls hat keinen Einfluss auf die Überwachung der Alarmtemperatur.         
