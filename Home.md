@@ -40,7 +40,7 @@ Aktuelle Temperatur, kann jederzeit unabhängig vom Intervall abgerufen werden.
 Übersicht der Sensor-Einstellungen.
 
 #### /alarm
-Anzeige und Änderung der Alarmtemperatur. 
+Anzeige und Änderung der Alarmtemperatur.   
 Für die Alarm-Überwachung wird ein Temperaturbereich als _Normal-Temperatur_ individuell festgelegt.   
 Werden die Grenzen dieses Bereichs erreicht/überschritten, erfolgt eine Alarmmeldung.   
 Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.      
