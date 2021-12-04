@@ -40,19 +40,18 @@ Aktuelle Temperatur, kann jederzeit unabhängig vom Intervall abgerufen werden.
 Übersicht der Sensor-Einstellungen.
 
 #### /alarm
-Anzeige und Änderung der Alarmtemperatur.      
-Fällt oder steigt die gemessene Temperatur auf diesen Wert, erfolgt eine Alarmmeldung.  
-Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur wieder um 2°C von der Alarmtemperatur abweicht. Dies verhindert häufige Alarmmeldungen bei kleinen Schwankungen.   
-Die Eingabe erfolgt mit vorangestellter Kennung **s** für **s**teigend, oder **f** für **f**allend.    
-Beispiele:   
-**s30** bedeutet, Alarm wenn die Temperatur auf 30°C oder höher steigt.     
-**f10** bedeutet, Alarm wenn die Temperatur auf 10°C oder weniger fällt.   
-Zur Überwachung einer Gefriertruhe, die nicht wärmer als -18°C werden soll, ist die richtige Einstellung **s-17**.   
-Zur Überwachung eines Winter-Gewächshauses, das nicht kälter als 10°C werden sollte, ist die richtige Einstellung **f9**.    
-   
-Werte zwischen -25 und 80 sind möglich, Standardwert ist f10 (fallend bei 10°C).  
-Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.   
-Der Admin hat die Möglichkeit, den Alarm mit [/resetalarm](https://github.com/umbm/Telegram-Temperatursensor/wiki/Home/wiki#resetalarm) vorzeitig zu deaktivieren (bevor die 2°C Abweichung erreicht wurden).
+Anzeige und Änderung der Alarmtemperatur. 
+Für die Alarm-Überwachung wird ein Temperaturbereich als _Normal-Temperatur_ individuell festgelegt.   
+Werden die Grenzen dieses Bereichs erreicht/überschritten, erfolgt eine Alarmmeldung.   
+Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.      
+Werte zwischen -25 und 80 sind möglich, Standardbereich nach Werkseinstellung ist 10 bis 26 °C.    
+Eingabeformat ist: TempMin#TempMax.  
+Beispiel:  
+**10#26** entspricht Normalbereich von 10 bis 26°C. Alarm erfolgt bei erreichen der Grenzwerte.   
+Beispiel zur Überwachung einer Gefriertruhe, die nicht wärmer als -18°C werden darf:      
+**-25#-17**   
+ 
+Der Admin hat die Möglichkeit, den Alarm mit [/resetalarm](https://github.com/umbm/Telegram-Temperatursensor/wiki/Home/wiki#resetalarm) vorzeitig zu deaktivieren. 
 
 
 #### /interval
