@@ -40,19 +40,26 @@ Aktuelle Temperatur, kann jederzeit unabhängig vom Intervall abgerufen werden.
 Übersicht der Sensor-Einstellungen.
 
 #### /alarm
-Anzeige und Änderung der Alarmtemperatur.   
-Fällt die gemessene Temperatur auf diesen Wert ab, erfolgt eine Alarmmeldung.  
-Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur auf + 2°C über die Alarmtemperatur steigt.  
-(Verhindert häufige Alarmmeldungen bei kleinen Schwankungen.)    
-Werte zwischen 0 und 40 sind möglich, Standardwert ist 10 °C.  
-Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.
+Anzeige und Änderung der Alarmtemperatur.      
+Fällt oder steigt die gemessene Temperatur auf diesen Wert, erfolgt eine Alarmmeldung.  
+Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur wieder um 2°C von der Alarmtemperatur abweicht. Dies verhindert häufige Alarmmeldungen bei kleinen Schwankungen.   
+Die Eingabe erfolgt mit vorangestellter Kennung s für steigend, oder f für fallend.    
+Beispiele:   
+s30 bedeutet, Alarm wenn die Temperatur auf 30°C oder höher ansteigt.     
+f10 bedeutet, Alarm wenn die Temperatur auf 10°C oder weniger abfällt.   
+Zur Überwachung einer Gefriertruhe, die nicht wärmer als -18°C werden sollte, ist die richtige Einstellung s-18.
+Zur Überwachung eines Winter-Gewächshauses, das nicht kälter als 10°C werden sollte, ist die richtige Einstellung f10.    
+   
+Werte zwischen -25 und 80 sind möglich, Standardwert ist f10 (fallend bei 10°C).  
+Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.   
+Der Admin hat die Möglichkeit, den Alarm mit [/resetalarm](https://github.com/umbm/Telegram-Temperatursensor/wiki/Home/_edit#resetalarm) vorzeitig zu deaktivieren (bevor die 2°C Abweichung erreicht wurden).
 
 
 #### /interval
 Änderung des Intervalls für die regelmäßige Benachrichtigung.   
 
 Es ist die Eingabe als Stunden oder Minuten möglich. 
-Bei Stunden sind Werte zwischen 0 und 24 h möglich, bei Minuten 0 und 1440. Die Eingabe erfolgt mit vorangestellter Kennung h oder m.   
+Bei Stunden sind Werte zwischen 0 und 24 h möglich, bei Minuten 0 und 1440. Die Eingabe erfolgt mit vorangestellter Kennung h für Stunden oder m für Minuten.   
 Beispiele:    
 h6 entspricht 6 Stunden.    
 m90 entspricht 90 Minuten.   
@@ -96,7 +103,7 @@ Festlegen des neuen Passworts.
 Dieser Befehl ist nur nach der 1. Registrierung des Admin oder nach /resetpw zugänglich
 
 #### /resetalarm
-Setzt einen aktiven Alarm zurück, auch wenn die normale Temperatur dafür (Alarmtemp + 2) noch nicht erreicht ist.
+Setzt einen aktiven Alarm zurück, auch wenn die normale Temperatur dafür (Abweichung von 2°C zur Alarmtemperatur) noch nicht erreicht ist.
 
 #### /bottoken  
 Zeigt den aktuell genutzten Bot-Token an.  
