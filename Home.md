@@ -43,16 +43,16 @@ Aktuelle Temperatur, kann jederzeit unabhängig vom Intervall abgerufen werden.
 Anzeige und Änderung der Alarmtemperatur.      
 Fällt oder steigt die gemessene Temperatur auf diesen Wert, erfolgt eine Alarmmeldung.  
 Der Alarm wird erst aufgehoben, wenn die aktuelle Temperatur wieder um 2°C von der Alarmtemperatur abweicht. Dies verhindert häufige Alarmmeldungen bei kleinen Schwankungen.   
-Die Eingabe erfolgt mit vorangestellter Kennung s für steigend, oder f für fallend.    
+Die Eingabe erfolgt mit vorangestellter Kennung **s** für steigend, oder **f** für fallend.    
 Beispiele:   
-s30 bedeutet, Alarm wenn die Temperatur auf 30°C oder höher ansteigt.     
-f10 bedeutet, Alarm wenn die Temperatur auf 10°C oder weniger abfällt.   
-Zur Überwachung einer Gefriertruhe, die nicht wärmer als -18°C werden sollte, ist die richtige Einstellung s-18.
-Zur Überwachung eines Winter-Gewächshauses, das nicht kälter als 10°C werden sollte, ist die richtige Einstellung f10.    
+**s30** bedeutet, Alarm wenn die Temperatur auf 30°C oder höher steigt.     
+**f10** bedeutet, Alarm wenn die Temperatur auf 10°C oder weniger fällt.   
+Zur Überwachung einer Gefriertruhe, die nicht wärmer als -18°C werden soll, ist die richtige Einstellung **s-17**.
+Zur Überwachung eines Winter-Gewächshauses, das nicht kälter als 10°C werden sollte, ist die richtige Einstellung **f9**.    
    
 Werte zwischen -25 und 80 sind möglich, Standardwert ist f10 (fallend bei 10°C).  
 Alarmmeldungen werden gleichzeitig an alle registrierten Nutzer verschickt.   
-Der Admin hat die Möglichkeit, den Alarm mit [/resetalarm](https://github.com/umbm/Telegram-Temperatursensor/wiki/Home/_edit#resetalarm) vorzeitig zu deaktivieren (bevor die 2°C Abweichung erreicht wurden).
+Der Admin hat die Möglichkeit, den Alarm mit [/resetalarm](https://github.com/umbm/Telegram-Temperatursensor/wiki/Home/wiki#resetalarm) vorzeitig zu deaktivieren (bevor die 2°C Abweichung erreicht wurden).
 
 
 #### /interval
