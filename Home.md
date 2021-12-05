@@ -95,6 +95,10 @@ Löscht einen gespeicherten Nutzer aus der Liste der angemeldeten Nutzer:
 Syntax: /killid:xxxxxxxx"   
 Die Admin-ID kann nur über zurücksetzen auf die Werkseinstellungen entfernt werden.
 
+#### /killid:all
+Löscht alle gespeicherten Nutzer aus der Liste der angemeldeten Nutzer.    
+Die Admin-ID bleibt erhalten und kann nur über zurücksetzen auf die Werkseinstellungen entfernt werden.    
+
 #### /resetpw:aktuellesPasswort
 Anstoßen der Änderung des momentanen Admin-Passworts.
 
